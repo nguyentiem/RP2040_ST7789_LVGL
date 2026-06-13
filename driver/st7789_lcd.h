@@ -17,7 +17,7 @@ extern "C" {
 
 #include "screen_config.h"    // Định nghĩa chân PIN_CS, PIN_DC, PIN_RESET, PIN_BL, v.v.
 
-void screen_config(); 
+void screen_config(void);
 
 void screen_set_window(uint16_t x0, uint16_t y0, uint16_t x1, uint16_t y1);
 void screen_push_pixels(const uint16_t *pixels, uint32_t len);
